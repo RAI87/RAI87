@@ -9,7 +9,7 @@ E trabalho como desenvolvedor Python freelance no [Fiverr](https://www.fiverr.co
 ## Projetos em destaque
 
 **[sistema-pedidos-api](https://github.com/RAI87/sistema-pedidos-api)**: API REST de gestão de pedidos com Spring Boot
-Spring Web, Spring Data JPA, validação de entrada, tratamento de erros centralizado e H2. Tem regra de negócio de verdade: estoque que baixa e volta no cancelamento, máquina de estados do pedido, desconto acima de R$ 500 e validação de CPF com dígito verificador. 30 testes com JUnit, Mockito e MockMvc, CI no GitHub Actions e API no ar no Render.
+Spring Web, Spring Data JPA, validação de entrada, tratamento de erros centralizado e H2. Tem regra de negócio de verdade: estoque que baixa e volta no cancelamento, máquina de estados do pedido, desconto acima de R$ 500 e validação de CPF com dígito verificador. 34 testes com JUnit, Mockito e MockMvc, CI no GitHub Actions, documentação OpenAPI com Swagger UI e API no ar no Render.
 
 **[cozinha-restaurante](https://github.com/RAI87/cozinha-restaurante)**: produtor-consumidor em Java
 Trabalho da faculdade de concorrência: 3 garçons e 2 cozinheiros ligados por uma fila FIFO com semáforos (vagas, pedidos e mutex), fornos compartilhados e encerramento sem matar thread.
