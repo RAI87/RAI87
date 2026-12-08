@@ -2,7 +2,9 @@
 
 Cursando Engenharia de Computação na UFCIMG (Divinópolis - MG). Estudando backend com Java e Spring Boot, com interesse em vaga de estágio em desenvolvimento de software.
 
-Também trabalho como desenvolvedor Python freelance no [Fiverr](https://www.fiverr.com/analytics87) desde fevereiro de 2025, fazendo web scraping, automações e integrações de IA para clientes internacionais.
+Também tenho uma empresa própria, a [87 Analytics](https://87analytics.com.br), que criei em dezembro de 2025: uma plataforma de inteligência empresarial para PMEs que transforma planilhas e XMLs de NF-e em dashboards executivos com KPIs, insights e plano de ação gerados por IA em 45 segundos. Cuido do desenvolvimento, do site, dos preços e do suporte.
+
+E trabalho como desenvolvedor Python freelance no [Fiverr](https://www.fiverr.com/analytics87) desde fevereiro de 2025, fazendo web scraping, automações e integrações de IA para clientes internacionais.
 
 ## Projetos em destaque
 
